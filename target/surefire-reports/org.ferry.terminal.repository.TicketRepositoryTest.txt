@@ -1,0 +1,4 @@
+-------------------------------------------------------------------------------
+Test set: org.ferry.terminal.repository.TicketRepositoryTest
+-------------------------------------------------------------------------------
+Tests run: 5, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.095 s -- in org.ferry.terminal.repository.TicketRepositoryTest
